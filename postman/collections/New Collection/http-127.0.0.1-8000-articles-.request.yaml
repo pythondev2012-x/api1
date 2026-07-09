@@ -1,0 +1,18 @@
+$kind: http-request
+name: http://127.0.0.1:8000/articles/
+url: http://127.0.0.1:8000/articles/
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: title
+      value: salom
+      description: ""
+      disabled: false
+    - type: text
+      key: content
+      value: eeqw
+      description: ""
+      disabled: false
+order: 1783506840538
